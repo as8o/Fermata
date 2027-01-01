@@ -1,8 +1,8 @@
 # F1 branch separation
 
-- `master`: exact upstream snapshot at `e69e405d2801301965fc94fa0aace122e41cfd09` (2026-12-29 sync).
+- `master`: exact upstream snapshot at `9b18e0b62397bc48a43ddcfef3cb98ac859a35e5` (upstream v2.0.4; 2027-01-01 sync).
 - `fix/android-auto-session-reactivation`: preserved original patch. Upstream PR [#849](https://github.com/AndreyPavlenko/Fermata/pull/849) merged; no duplicate implementation.
-- `fix/youtube-fullscreen-quality`: clean upstream-compatible quality menu patch; no F1 packaging changes.
+- `fix/youtube-fullscreen-quality`: clean upstream-compatible quality menu patch, including the two review follow-up commits; no F1 packaging changes.
 - `feature/android-auto-f1`: clean quality patch plus F1 branding, package suffix, projection wrappers, build and test documentation.
 - `archive/f1-2026-12-29` and `archive/f1-launcher-2026-12-29`: previous F1 and master snapshots.
 
